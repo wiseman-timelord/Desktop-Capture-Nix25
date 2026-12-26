@@ -1,6 +1,6 @@
 ![Desktop-Capture-Nix25](https://raw.githubusercontent.com/wiseman-timelord/Desktop-264-Capture/refs/heads/main/media/project_banner.jpg)
 
-Statue: Alpha - Pending completion of sibling project "Desktop-Capture-Nix25", this is a NixOS conversion of the Windows Python App "Desktop-Capture-Win1011".
+Statue: Alpha - Pending completion of sibling project "Desktop-Capture-Nix25", this is a NixOS conversion of the Windows Python App [Desktop-Capture-Win1011](https://github.com/wiseman-timelord/Desktop-Capture-Win1011).
 
 All contents below is from windows version and needs updating appropriately...
 `````
